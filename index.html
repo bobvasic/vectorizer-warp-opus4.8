@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vectorizer — turn any raster image into crisp, infinitely scalable vector art in seconds." />
+  <title>Vectorizer — Raster to Vector, Instantly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Vectorizer home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <path d="M6 24 16 6l10 18z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="6" cy="24" r="3" fill="currentColor"/>
+            <circle cx="26" cy="24" r="3" fill="currentColor"/>
+            <circle cx="16" cy="6" r="3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand__name">Vectorizer</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <a class="btn btn--ghost" href="#cta">Get started</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <span class="pill">AI-powered tracing engine</span>
+          <h1 class="hero__title">Turn any image into <span class="grad">crisp vectors</span> in seconds.</h1>
+          <p class="hero__sub">
+            Vectorizer converts logos, sketches, and photos into clean, infinitely
+            scalable SVGs — no manual node-pushing required. Pixel in, vector out.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#cta">Upload an image</a>
+            <a class="btn btn--ghost" href="#how">See how it works</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>0.8s</strong><span>avg. trace time</span></li>
+            <li><strong>4K+</strong><span>paths supported</span></li>
+            <li><strong>SVG · PDF · EPS</strong><span>export formats</span></li>
+          </ul>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <div class="card-3d">
+            <svg viewBox="0 0 200 200" width="100%" height="100%">
+              <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#8b5cf6"/>
+                  <stop offset="1" stop-color="#22d3ee"/>
+                </linearGradient>
+              </defs>
+              <polygon points="100,20 175,150 25,150" fill="none" stroke="url(#g)" stroke-width="3"/>
+              <circle cx="100" cy="20" r="6" fill="#8b5cf6"/>
+              <circle cx="175" cy="150" r="6" fill="#22d3ee"/>
+              <circle cx="25" cy="150" r="6" fill="#22d3ee"/>
+              <circle cx="100" cy="110" r="40" fill="none" stroke="url(#g)" stroke-width="3" stroke-dasharray="6 6"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section__title">Built for designers who move fast</h2>
+        <p class="section__lead">Everything you need to ship pixel-perfect vector assets.</p>
+        <div class="grid">
+          <article class="feature">
+            <div class="feature__icon">⚡</div>
+            <h3>Instant tracing</h3>
+            <p>Sub-second conversion powered by an adaptive edge-detection pipeline.</p>
+          </article>
+          <article class="feature">
+            <div class="feature__icon">🎯</div>
+            <h3>Precision paths</h3>
+            <p>Bézier optimization keeps curves smooth and node counts low.</p>
+          </article>
+          <article class="feature">
+            <div class="feature__icon">🎨</div>
+            <h3>Color control</h3>
+            <p>Posterize, limit palettes, or extract full-color layered vectors.</p>
+          </article>
+          <article class="feature">
+            <div class="feature__icon">📦</div>
+            <h3>Export anywhere</h3>
+            <p>Download production-ready SVG, PDF, and EPS with one click.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">From pixels to paths in three steps</h2>
+        <div class="steps">
+          <div class="step">
+            <span class="step__num">1</span>
+            <h3>Upload</h3>
+            <p>Drop in a PNG, JPG, or screenshot — up to 25&nbsp;MB.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">2</span>
+            <h3>Tune</h3>
+            <p>Adjust detail, smoothing, and color thresholds in real time.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">3</span>
+            <h3>Export</h3>
+            <p>Grab a clean vector ready for the web, print, or cutting machines.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="cta">
+      <div class="container cta__inner">
+        <h2>Ready to vectorize?</h2>
+        <p>Start converting images for free — no account required.</p>
+        <a class="btn btn--primary btn--lg" href="#top">Launch Vectorizer</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="brand__name">Vectorizer</span>
+      <span class="footer__copy">&copy; <span id="year">2026</span> Vectorizer. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
